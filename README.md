@@ -48,6 +48,7 @@ The dataset contains store sales records including product details, sales amount
 
 ## Files Included
 - Store_Sales_Analysis-MySQL.sql
+- Store_Sales_Dataset.xlsx
 - README.md
 
 ## Future Improvements
